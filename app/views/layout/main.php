@@ -13,7 +13,7 @@
         <div class="flex gap-10">
           <a href="/">Home</a>
           <a href="/posts">Posts</a>
-          <?php if($user): ?>
+          <?php if($user ?? null): ?>
             <a href="/logout">Logout</a>
           <?php else: ?>
             <a href="/login">Login</a>

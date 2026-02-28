@@ -272,3 +272,19 @@
 [2025-02-28 12:41:20] Error:ErrorException: Undefined variable $user in C:\laragon\www\blog-post\app\views\layout\main.php on line 13
 [2025-02-28 12:53:38] Error:ErrorException: Undefined property: App\Models\User::$title in C:\laragon\www\blog-post\app\views\admin\users\index.php on line 15
 [2025-03-02 14:36:57] Error:ErrorException: Undefined variable $prevDisabled in C:\laragon\www\blog-post\app\views\posts\index.php on line 59
+[2026-02-28 15:56:59] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 15:56:59] Error:ErrorException: Undefined variable $user in C:\laragon\www\blog-post\app\views\layout\main.php on line 16
+[2026-02-28 15:57:02] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 15:57:02] Error:ErrorException: Undefined variable $user in C:\laragon\www\blog-post\app\views\layout\main.php on line 16
+[2026-02-28 15:57:33] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 15:57:33] Error:ErrorException: Undefined variable $user in C:\laragon\www\blog-post\app\views\layout\main.php on line 16
+[2026-02-28 15:58:17] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 15:58:17] Error:ErrorException: Undefined variable $user in C:\laragon\www\blog-post\app\views\layout\main.php on line 16
+[2026-02-28 15:58:45] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 15:58:45] Error:ErrorException: Undefined variable $user in C:\laragon\www\blog-post\app\views\layout\main.php on line 16
+[2026-02-28 16:13:32] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 16:13:35] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 16:13:47] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 16:14:11] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 16:15:38] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25
+[2026-02-28 16:16:50] Error:Exception: Could not connect to database. in C:\laragon\www\blog-post\core\Database.php on line 25

@@ -55,9 +55,10 @@ class ErrorHandler {
       $trace = "";
     }
 
+    View::share('user', null);
     http_response_code(500);
     echo View::render(
-      "errors/500", 
+      "errors/500",
       ['errorMessage' => $errorMessage, 'trace' => $trace, 'isDebug' => $isDebug],
       "layout/main"
     );

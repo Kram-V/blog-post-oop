@@ -42,8 +42,8 @@ class Auth {
 
     if (!empty($userId)) {
       $user = User::find($userId);
-      return $user;
-    } 
+      return $user ?: null;
+    }
 
     $user = RememberMe::user();
     return $user;
