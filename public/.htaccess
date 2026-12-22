@@ -1,8 +1,3 @@
-<IfModule mod_rewrite.c>
-    RewriteEngine On
-
-    # Route all requests to index.php if file/directory doesn't exist
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule ^ index.php [QSA,L]
-</IfModule>
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
